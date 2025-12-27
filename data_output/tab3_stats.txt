@@ -1,0 +1,7 @@
+
+Statistiques descriptive de la table Daily calories
+==========================================
+Statistic  N    Mean    St. Dev. Min  Max 
+------------------------------------------
+Calories  940 2,303.610 718.167   0  4,900
+------------------------------------------

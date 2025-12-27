@@ -1,0 +1,13 @@
+
+Statistiques descriptive de Daily Activity
+=========================================================
+Statistic             N    Mean    St. Dev.   Min   Max  
+---------------------------------------------------------
+TotalSteps           940 7,637.911 5,087.151   0   36,019
+TotalDistance        940   5.490     3.925   0.000 28.030
+Calories             940 2,303.610  718.167    0   4,900 
+SedentaryMinutes     940  991.211   301.267    0   1,440 
+LightlyActiveMinutes 940  192.813   109.175    0    518  
+FairlyActiveMinutes  940  13.565    19.987     0    143  
+VeryActiveMinutes    940  21.165    32.845     0    210  
+---------------------------------------------------------
